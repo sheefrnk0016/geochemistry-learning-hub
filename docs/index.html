@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c151e"><meta name="description" content="18 個學科館，逐頁中英對照、基礎解說與可操作的地球化學學習工具。">
+<title>地球化學學習室 · Geochemistry Atlas</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="assets/style.css">
+<script src="assets/vendor/katex/katex.min.js" defer></script>
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="topbar">
+ <a class="brand" href="#/"><img src="assets/icon.svg" alt="" width="34" height="34"><span>地球化學學習室<small>GEOCHEMISTRY ATLAS</small></span></a>
+ <nav aria-label="主要導覽"><a href="#/" data-nav="home">學科館</a><a href="#/lab" data-nav="lab">互動實驗室</a><a href="#/notebook" data-nav="notebook">我的學習</a><a href="#/coverage" data-nav="coverage">教材清冊</a></nav>
+ <div class="top-actions"><button id="search-open" aria-label="搜尋教材">搜尋 <kbd>/</kbd></button><button id="theme" class="icon-button" aria-label="切換明暗主題">◐</button></div>
+</header>
+<div id="app"><main id="main"><p class="loading">正在開啟學習室…</p></main></div>
+<footer class="site-footer"><span>從一個概念，走進地球的故事。</span><a href="https://github.com/sheefrnk0016/geochemistry-learning-hub" target="_blank" rel="noopener">原始碼與離線版</a><a href="#/coverage">來源與內容狀態</a></footer>
+<dialog id="search-dialog"><form method="dialog" class="dialog-top"><strong>搜尋學習室</strong><button aria-label="關閉搜尋">關閉</button></form><label class="search-label" for="search-input">教材名稱、中英術語或內文</label><input id="search-input" type="search" placeholder="例如：分配係數、Rayleigh、groundwater" autocomplete="off"><div class="search-options"><label for="search-subject">範圍</label><select id="search-subject"><option value="">全部學科</option></select><button id="search-full">搜尋全部內文</button></div><p id="search-status" role="status"></p><div id="search-results"></div></dialog>
+<dialog id="pdf-dialog"><form method="dialog" class="dialog-top"><strong id="pdf-title">原始教材頁面</strong><button>關閉</button></form><div class="pdf-tools"><button id="pdf-smaller" aria-label="縮小原頁">縮小</button><button id="pdf-larger" aria-label="放大原頁">放大</button><a id="pdf-download" download>下載原 PDF</a></div><div id="pdf-view" aria-live="polite"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

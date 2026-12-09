@@ -1,0 +1,667 @@
+{
+  "S11:1": {
+    "complete": true,
+    "method": "Read the full rendered source page, correct each block, and reconstruct equations against the original layout.",
+    "blocks": {
+      "b001": {
+        "enHash": "4e9fd17ccf5f13be34ced4da1a8a596145a95aa71d3d3322d72340b6309c7637",
+        "zh": "瑞利分離結晶"
+      },
+      "b002": {
+        "enHash": "cf6e36c50e546fe3f30f0d97234a409ab57a6cc9322c821299e10cb5d6e2256f",
+        "zh": "本推導改寫自："
+      },
+      "b003": {
+        "enHash": "bc7cd93f53039a3b9308c9f42ac0e3c6d9b7d32405293e9d77ecae43359703b8",
+        "zh": "Albarède, F.（2003），Geochemistry: An Introduction（《地球化學導論》），Cambridge Press，262 頁。"
+      },
+      "b004": {
+        "enHash": "782a6809f828e79e9250b8c6649697880620dbfb6948f50ebb137953cf133904",
+        "zh": "符號定義："
+      },
+      "b005": {
+        "enHash": "afbf562034ff3b4726066fd4282c83e5f049b6767f2ea900807682c5bf6b5222",
+        "zh": "Mₗ：液相的總質量。",
+        "latex": "M_l"
+      },
+      "b006": {
+        "enHash": "463c8b4650253cdc294e95383d3a7594e2c3884211988e99a9f304bf18975b80",
+        "zh": "= 液相的總質量。"
+      },
+      "b007": {
+        "enHash": "182bf99833e284abfaf415ad817bfa2d7cb06015eaf12bfc7c1f6df3f783be9f",
+        "zh": "Mₛ：固相的總質量。",
+        "latex": "M_s"
+      },
+      "b008": {
+        "enHash": "cf790b4b10a89bfbdba76b8a1a6cfd0229fe0a8df2bc5e75e7a51021cf69a8cf",
+        "zh": "= 固相的總質量。"
+      },
+      "b009": {
+        "enHash": "a44fc9cda82947e9fc72b83858e46ede10c0b64dc35be35df9ef4aa48a2d77e8",
+        "zh": "mₗ：液相中元素 i 的質量。",
+        "latex": "m_l"
+      },
+      "b010": {
+        "enHash": "4f3032e6e32c6dbbe4d1d570dafc33d297cf1309f4f5a307afde8e2e33ff9d79",
+        "zh": "= 液相中元素 i 的質量。"
+      },
+      "b011": {
+        "enHash": "d2a2aa798f537df0283686d32bf5a00414717d6e11317baba4ccbffb7bf192f7",
+        "zh": "mₛ：固相中元素 i 的質量。",
+        "latex": "m_s"
+      },
+      "b012": {
+        "enHash": "97f644bbbfdfc31876b6d1a2ba8a3fede5d1bdf0fbb21e4f77cc60e9a6641bdf",
+        "zh": "= 固相中元素 i 的質量。"
+      },
+      "b013": {
+        "enHash": "3bcdededab602be7b56c0fd0a73d1f87faeb9ac606383e453dd1a740b056f976",
+        "zh": "依質量守恆，若形成少量固體，則："
+      },
+      "b014": {
+        "enHash": "2266827b100706a7a056c9bee411fbb9b5bf7fa97c7ae08950cf385be4739179",
+        "zh": "液相總質量的減少，等於固相總質量的增加。",
+        "latex": "dM_l+dM_s=0"
+      },
+      "b015": {
+        "enHash": "e7f4be9c4ee2d9e664eeebc8776b2750eca79a9b9aa321ec0fb54ca10fa5cdab",
+        "zh": "液相失去的元素 i 質量，等於這一小步固相取得的元素 i 質量。",
+        "latex": "dm_l+dm_s=0"
+      },
+      "b016": {
+        "enHash": "e71086275eedf4448c96adb675a8cf0f47b367f8c11e60d2d1da6f7dcfa798ee",
+        "zh": "液相與新生固相之間的瞬時平衡，可寫成以下關係："
+      },
+      "b017": {
+        "enHash": "f09a517b38bb25177e573c889fc1cc9606409030f5d183b8cd88c76d76c526d9",
+        "zh": "新生成固相中元素 i 的濃度為 Cₛ。由分配係數 D = Cₛ/Cₗ，可寫成 Cₛ = DCₗ = Dmₗ/Mₗ。",
+        "latex": "\\frac{dm_s}{dM_s}=C_s=DC_l=D\\frac{m_l}{M_l}"
+      },
+      "b018": {
+        "enHash": "ee91de8e896dc16d558308d0b34320e4b08aa4d40c370466defcdf034b29d626",
+        "zh": "其中 Cₛ 與 Cₗ 分別是元素 i 在固相與液相中的濃度，"
+      },
+      "b019": {
+        "enHash": "e7d7f8109022ce69a95076b45bfb7c4e7acbfba1ef2f2026fdb4836db5abf913",
+        "zh": "依序對應固相與液相。"
+      },
+      "b020": {
+        "enHash": "be6e42f6a9e5fb4b6eeb3312212a73a00533f28326b6837ab1be6ec3498cf086",
+        "zh": "將質量守恆式代入平衡關係，得到："
+      },
+      "b021": {
+        "enHash": "80ef5243ee35c92b306bbf3571719cd588a35282cda79c23eda7034f3f5e3b91",
+        "zh": "利用 dmₛ = −dmₗ、dMₛ = −dMₗ，兩個負號相消，可得到液相質量變化的關係。",
+        "latex": "\\frac{dm_l}{dM_l}=D\\frac{m_l}{M_l}"
+      },
+      "b022": {
+        "enHash": "8a763e93693ae0b8a8a59306fc86edbd0ca3b18d60ecc41216514a7b9f92b7ae",
+        "zh": "由於 Cₗ = mₗ/Mₗ，"
+      },
+      "b023": {
+        "enHash": "0f701990784d6c5a92aa2cb91807886ff55ae4bc9792cd23caf043209cda48c6",
+        "zh": "或者寫成下列等價形式。"
+      },
+      "b024": {
+        "enHash": "bb7208bc9b5d7c04f1236a82a0093a5e33f40423d5ba8d4266f7092c3ba43b62",
+        "zh": "此處擷取出的驚嘆號為文字編碼殘留；原頁未顯示對應的實質內容。"
+      },
+      "b025": {
+        "enHash": "e71ac7ec6444c46468ba36ef7c47fd92d4110c28e18ae860283c76b183bfde28",
+        "zh": "兩側同除以 mₗ，再乘以 dMₗ，可得到元素質量相對變化和液相總質量相對變化的關係。",
+        "latex": "\\frac{dm_l}{m_l}=D\\frac{dM_l}{M_l}"
+      },
+      "b026": {
+        "enHash": "71194ea36ce3642fa9467d625c806fa50cec5f558853a85ba388c8fe67b2d5ec",
+        "zh": "由 Cₗ = mₗ/Mₗ，取自然對數可得 ln Cₗ = ln mₗ − ln Mₗ，再微分即可得到濃度的相對變化。",
+        "latex": "\\begin{aligned}C_l&=\\frac{m_l}{M_l}\\\\\\ln C_l&=\\ln m_l-\\ln M_l\\\\\\frac{dC_l}{C_l}&=\\frac{dm_l}{m_l}-\\frac{dM_l}{M_l}\\end{aligned}"
+      },
+      "b027": {
+        "enHash": "c72f778f4317df98fc67d4fe4eda31f4683ae3d71b83a88243ab8bd8a8063d55",
+        "zh": "將這個式子重新排列："
+      },
+      "b028": {
+        "enHash": "fcbad5fec461adae03b11d58aafff6ed264c84c6a33e7d75d8951f9e5a426826",
+        "zh": "將下列新表示式代回："
+      },
+      "b029": {
+        "enHash": "a03b66334a7d6e30bf1bb4c9efd4acf3ff116ba487fc4ac7f1209d61c6e42075",
+        "zh": "液相中元素質量的相對變化，可拆成濃度和液相總質量的相對變化。",
+        "latex": "\\frac{dm_l}{m_l}=\\frac{dC_l}{C_l}+\\frac{dM_l}{M_l}"
+      },
+      "b030": {
+        "enHash": "e8cb786790107dd8be4ccfc615e6db8a317b9f21a8f271ff16357cfcbbbc322f",
+        "zh": "把 dmₗ/mₗ = dCₗ/Cₗ + dMₗ/Mₗ 代回 dmₗ/mₗ = D dMₗ/Mₗ，接續推導見下一頁。",
+        "latex": "\\frac{dC_l}{C_l}+\\frac{dM_l}{M_l}=D\\frac{dM_l}{M_l}"
+      }
+    },
+    "explanation": [
+      {
+        "title": "這一頁要解決什麼？",
+        "text": "目標是知道晶體不斷從岩漿分離後，元素在殘餘熔體中的濃度如何改變。先分清大寫 M 是整個相的總質量，小寫 m 是其中某個元素的質量；C = m/M 才是濃度。濃度上升不代表元素總量增加，也可能是液相總質量下降得更快。"
+      },
+      {
+        "title": "為什麼使用微分？",
+        "text": "每一步新生晶體的成分取決於當時的熔體濃度，所以不能假設所有晶體從頭到尾具有相同成分。dm 和 dM 描述一個極小結晶步驟；在這一步，移到固相的總質量與元素質量都能由守恆列出。"
+      },
+      {
+        "title": "兩個守恆式如何連到分配係數？",
+        "text": "新生晶體的元素濃度是 dmₛ/dMₛ。先用 Cₛ = DCₗ 表示瞬時平衡，再用 dMₛ = −dMₗ 和 dmₛ = −dmₗ 消去固相變數。兩個負號相消，得到液相形式。",
+        "latex": "\\frac{dm_l}{m_l}=D\\frac{dM_l}{M_l}"
+      },
+      {
+        "title": "為什麼要取自然對數？",
+        "text": "Cₗ 是 mₗ 與 Mₗ 的商。取自然對數可把除法變成相減，再使用 d(ln x) = dx/x，就能把濃度變化與兩個質量變化拆開。這是微分規則的代數推導，不需要另外假設某種元素會富集。"
+      },
+      {
+        "title": "先檢查變化方向",
+        "text": "當 D = 1，晶體與熔體濃度相同，液相的濃度不會因這種移除而改變；D < 1 時元素較偏好熔體，殘餘熔體可富集。這些方向會在下一頁的整合公式中再得到確認。"
+      }
+    ]
+  },
+  "S11:2": {
+    "complete": true,
+    "method": "Read the full rendered source page, correct each block, and reconstruct equations against the original layout.",
+    "blocks": {
+      "b001": {
+        "enHash": "c795635b0eec49e07196a0b3ad5335ff625f8742ca978f518321377ded19321d",
+        "zh": "瑞利分餾"
+      },
+      "b002": {
+        "enHash": "58c0e7476a0d98d74ec64f7d9241c9d5e7c0e0991739eb1cde0b4d173a988e14",
+        "zh": "第 2 頁，共 2 頁。"
+      },
+      "b003": {
+        "enHash": "92747415823159d9445db115424066c422eac4838d755ec46e8019f355a41745",
+        "zh": "整理上一頁的關係，得到濃度相對變化與液相總質量相對變化之間的公式。",
+        "latex": "\\frac{dC_l}{C_l}=(D-1)\\frac{dM_l}{M_l}"
+      },
+      "b004": {
+        "enHash": "a0d60ab0810099ad3b2da183bcccd27984a3aa1d144f634608a75abdc650f04d",
+        "zh": "定義剩餘熔體比例 F = Mₗ/M₀，"
+      },
+      "b005": {
+        "enHash": "5dfc2e79e36b5948a166485a59080b5709a2f89de28866c5901538eaca83f580",
+        "zh": "其中 M₀ 是系統初始的總質量。",
+        "latex": "F=\\frac{M_l}{M_0}"
+      },
+      "b006": {
+        "enHash": "17ad896a166b603afc867690f43fc88204b23a624f2a4aa0dd036cd1b51c12f7",
+        "zh": "微分 F = Mₗ/M₀，可得 dF = dMₗ/M₀；"
+      },
+      "b007": {
+        "enHash": "de7a8aee45fe6468bfe7244f7bb9d3d39d35b5faf3768f1b1b66cc46cd450f6b",
+        "zh": "再將兩側除以 F：",
+        "latex": "dF=\\frac{dM_l}{M_0}"
+      },
+      "b008": {
+        "enHash": "11acec861042aa1af53d6bd952884407d8fff6d4508c5b622434e5416343dedf",
+        "zh": "因 M₀ 為固定初始量，dF/F 等於 dMₗ/Mₗ。",
+        "latex": "\\frac{dF}{F}=\\frac{1}{F}\\frac{dM_l}{M_0}=\\frac{M_0}{M_l}\\frac{dM_l}{M_0}=\\frac{dM_l}{M_l}"
+      },
+      "b009": {
+        "enHash": "a000f03461f3c4b75f14c64ab721a818379b57215387a3a1f3c29fa5d2fc5c8b",
+        "zh": "將這個結果代入："
+      },
+      "b010": {
+        "enHash": "6dc431901631f402c24f23449170847834e2715d41c2a72e5df08d3913d71f33",
+        "zh": "在 dCₗ/Cₗ = (D − 1)dMₗ/Mₗ 中，以 dF/F 取代 dMₗ/Mₗ，得到：",
+        "latex": "\\frac{dC_l}{C_l}=(D-1)\\frac{dM_l}{M_l}"
+      },
+      "b011": {
+        "enHash": "0b85a8a9c785dd0f1d5e1efb21e82797b3dabfffa5639d14a1d40e4c4fdacba4",
+        "zh": "濃度的相對變化，可用剩餘熔體比例的相對變化表示。",
+        "latex": "\\frac{dC_l}{C_l}=(D-1)\\frac{dF}{F}"
+      },
+      "b012": {
+        "enHash": "f9d39d3418cc04d08c225386462154f86bfcc3ba6b0a0b612b1678765d1a2b03",
+        "zh": "現在，從初始狀態到最後狀態，對兩側積分："
+      },
+      "b013": {
+        "enHash": "19a131be1dc33769d250fd7d4ed8963894f9dae9c32aaf6955c371cc889f79f5",
+        "zh": "左側濃度由 C₀ 積分至 Cₗ，右側剩餘熔體比例由 1 積分至 F；D 在本推導中視為常數。",
+        "latex": "\\int_{C_0}^{C_l}\\frac{dC}{C}=(D-1)\\int_1^F\\frac{dF}{F}"
+      },
+      "b014": {
+        "enHash": "19d6d859064a18ed7694d8fd33476420911017853ba772bfb6fb7040a6e939cf",
+        "zh": "積分符號；與前段的完整積分式一同閱讀。",
+        "latex": "\\int"
+      },
+      "b015": {
+        "enHash": "a595d6491d5eb85926733be4bf4669e01e5ad533d40b4b7ba1caea633f32bf40",
+        "zh": "左側積分的上限為 Cₗ。",
+        "latex": "C_l"
+      },
+      "b016": {
+        "enHash": "8324cee4651bf9a53e1e39b3d9f92a51e9f94f971c5209c7b73f458552ce7610",
+        "zh": "積分後得到："
+      },
+      "b017": {
+        "enHash": "e545c2c24e6463d7c4fe3829940627b226c0b9be7a8c7dbe964768da48f1ab9d",
+        "zh": "ln 表示自然對數。",
+        "latex": "\\ln"
+      },
+      "b018": {
+        "enHash": "06ff936f79bdf34f2736733138017962e72d8519b256a2a091e845906bf17b1e",
+        "zh": "自然對數形式為 ln(Cₗ/C₀) = (D − 1) ln F。",
+        "latex": "\\ln\\frac{C_l}{C_0}=(D-1)\\ln F"
+      },
+      "b019": {
+        "enHash": "fd2002249bcc6ddc28cd7a431684ad74e3d7a9f6ccd6e5aaf76bcc859791aeef",
+        "zh": "兩側取指數，即得到瑞利方程式："
+      },
+      "b020": {
+        "enHash": "ac525549b335861b88105e6630aa0ce1536228a7e6c326b4899fdd0bb0381af4",
+        "zh": "殘餘熔體濃度相對初始濃度之比，等於剩餘熔體比例的 D − 1 次方。",
+        "latex": "\\frac{C_l}{C_0}=F^{D-1}"
+      }
+    },
+    "explanation": [
+      {
+        "title": "從微分到完整過程",
+        "text": "上一頁只描述一小步結晶。積分把所有小步連起來：一開始 F = 1、Cₗ = C₀；後來液相減少到 F，濃度變成 Cₗ。D 必須在此模型中固定，才能直接提出積分號外。"
+      },
+      {
+        "title": "逐步算例",
+        "text": "假設初始濃度 C₀ = 10 ppm、D = 0.2，結晶後剩下一半熔體，F = 0.5。指數 D − 1 = −0.8，所以 Cₗ/C₀ = 0.5⁻⁰·⁸ ≈ 1.741，最後 Cₗ ≈ 17.41 ppm。這是教學算例，不是量測資料。",
+        "latex": "C_l=10\\times0.5^{-0.8}\\approx17.41\\ \\mathrm{ppm}"
+      },
+      {
+        "title": "用邊界值自我檢查",
+        "text": "F = 1 時尚未結晶，答案必須回到 Cₗ/C₀ = 1。D = 1 時，任何 F 都得到 1。D < 1 時，F 減小會使濃度上升；D > 1 時則下降。F = 0 不屬於殘餘熔體濃度仍有定義的狀態，不直接代入。"
+      },
+      {
+        "title": "這條式子能回答什麼？",
+        "text": "它回答指定 D 與剩餘熔體比例時，殘餘熔體的元素濃度。它不是累積晶體的平均濃度，也不等同批次部分熔融。若多種礦物同時結晶，應先依其質量比例計算總體分配係數；若 D 隨結晶改變，就需分段處理。"
+      }
+    ]
+  },
+  "S23:1": {
+    "complete": true,
+    "method": "Read the full rendered source page, correct each block, and reconstruct equations against the original layout.",
+    "blocks": {
+      "b001": {
+        "enHash": "5080b5f46c9372c6212b76be57c29cd08a6f67d3e6fb775ddb508267a167de94",
+        "zh": "溶解度計算"
+      },
+      "b002": {
+        "enHash": "d510dd7d9dd1e4ee860062294bf47df37e7668e6b35efa72bddaae37175e65fd",
+        "zh": "ESS 312"
+      },
+      "b003": {
+        "enHash": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+        "zh": "日期分隔符。"
+      },
+      "b004": {
+        "enHash": "65aaa0cd15f753a9685afb59d1eeb57ae5a2a6d7ce2982427a1c57a6104a534b",
+        "zh": "2010 年 5 月 10 日。"
+      },
+      "b005": {
+        "enHash": "92ca060f7e6dd43f1c128bed9b30b11b645f53af12f99d3c5c618350385a432f",
+        "zh": "課堂上考慮一個處於平衡的反應："
+      },
+      "b006": {
+        "enHash": "b9ff8342fd4c0c7b60a506bade425d2b5bee7de47e368945c45a5022603dd84b",
+        "zh": "aA + bB ⇌ cC + dD；a、b、c、d 為反應係數。",
+        "latex": "aA+bB\\rightleftharpoons cC+dD"
+      },
+      "b007": {
+        "enHash": "42553e43b54f5444ad87b9280bb42fc6a745cdc627284811730f7d8207daffc4",
+        "zh": "右側生成物為 cC + dD。"
+      },
+      "b008": {
+        "enHash": "fd0ad9026eee596b7072a762941f60bef57e760a230edd450b3a634825685c2a",
+        "zh": "式（1）。"
+      },
+      "b009": {
+        "enHash": "d45b06da6fe4b31dfd3c8f368f084a107aabbf0db505aaa7057a84e23ceccaad",
+        "zh": "並推導出平衡常數與生成物、反應物之間的標準態 Gibbs 自由能差的簡單關係："
+      },
+      "b010": {
+        "enHash": "0af95d6a0a87ebab8cb8c70c6d77875fcb94facf01653a95bbc38b794f9d8733",
+        "zh": "以活度的反應商表示平衡常數時，ln K_eq = −ΔG°/(RT)。",
+        "latex": "\\ln\\left(\\frac{a_C^c a_D^d}{a_A^a a_B^b}\\right)=\\ln K_{eq}=-\\frac{\\Delta G^\\circ}{RT}"
+      },
+      "b011": {
+        "enHash": "0e77e68ba5473d98840c3212f4a8cb801226494f1162c8001a9f4ed7b00cbaa8",
+        "zh": "式（2）。"
+      },
+      "b012": {
+        "enHash": "e0e5ee88cd11428ea4581e6cb769a5c7fcacca26349efd8b78c6c82284c100d8",
+        "zh": "等價地，也可寫成："
+      },
+      "b013": {
+        "enHash": "d23487e042294830c5164c1e9e5a75c9508330cca1873837c36da3c972db1219",
+        "zh": "ΔG° 為標準態反應 Gibbs 自由能。",
+        "latex": "\\Delta G^\\circ"
+      },
+      "b014": {
+        "enHash": "3071be4d5d8cefb6fe7f23c71d63981ab338fd8cf486b5719b76b165d021a477",
+        "zh": "將兩側取指數：K_eq = exp[−ΔG°/(RT)]。",
+        "latex": "K_{eq}=e^{-\\Delta G^\\circ/(RT)}"
+      },
+      "b015": {
+        "enHash": "46f789d1efeefad080846917a6a4a761d0e1804bb0a4f27fa4634a887ec26265",
+        "zh": "式（3）。"
+      },
+      "b016": {
+        "enHash": "4aef61bd9090bb2ef833f64492113482d9bdddd8ba061cb4d77751423b4cd267",
+        "zh": "對溶解反應而言，這個結果將飽和溶液中的離子活度積 IAP，與可量測的鹽類濃度，以及溶液中各物質的標準生成 Gibbs 自由能 ΔG°f 連結起來。"
+      },
+      "b017": {
+        "enHash": "1dd06d52f6fb25f821c36dc662e5f5b6e5e03705db0dddf15e42bcd6434be120",
+        "zh": "例如，對石膏 CaSO₄·2H₂O 的飽和溶液，溶解反應為："
+      },
+      "b018": {
+        "enHash": "7f9a23cd779f3e8554606b2c89af5ae020cd6dcb942ea3b5c4613aad8257d4f8",
+        "zh": "石膏 CaSO₄·2H₂O 為固體反應物。",
+        "latex": "CaSO_4\\cdot2H_2O\\rightleftharpoons Ca^{2+}+SO_4^{2-}+2H_2O"
+      },
+      "b019": {
+        "enHash": "d90fa59043216d3f1aea8a16367fd7653c7db8c4e506e5e32224a1dac00a369f",
+        "zh": "生成 Ca²⁺、SO₄²⁻ 與 2H₂O。"
+      },
+      "b020": {
+        "enHash": "cbe3b52ccdb46fd15e9f52b372fc95b549e6d8a1c5202fda06e4f3bf478e41ca",
+        "zh": "式（4）。"
+      },
+      "b021": {
+        "enHash": "c7e39d89f6cdddce44b7fc4b68d803aa6c770d3da154a8c9c314aea8480c64e3",
+        "zh": "計算 298 K、1 bar 下的平衡常數，使用下列表列數據："
+      },
+      "b022": {
+        "enHash": "943ae60b331ded4aee350b572b7dcfc0bfcf1caa07622e5b6ca94318de73c822",
+        "zh": "物質。"
+      },
+      "b023": {
+        "enHash": "87f6989232a1ef39122889545d515dd83fee478a69d0f827508acc5613b7624c",
+        "zh": "依序為 CaSO₄·2H₂O、H₂O、Ca²⁺、SO₄²⁻。"
+      },
+      "b024": {
+        "enHash": "813c2187e20846494ad5eef75d3dc64d52f6df79a6d9481c6aab94a888e88224",
+        "zh": "標準生成 Gibbs 自由能 ΔG°f（kJ/mol）：CaSO₄·2H₂O = −1796.4；H₂O = −237.2；Ca²⁺ = −553.8；SO₄²⁻ = −742.0。"
+      },
+      "b025": {
+        "enHash": "f05462c10795c37d3c10a19b6cdd94655b119972d67e7ad57ac17e8fb97a0d4a",
+        "zh": "依反應係數加總，計算此反應的 ΔG°："
+      },
+      "b026": {
+        "enHash": "4a367c805a7c5265e55282a5ae7198d9126d753f481921d6c5cbe4450bd63ec3",
+        "zh": "原文列式為 −742.0 − 553.8 − 2(237.2) − (−1796.4)，並將結果寫為 26.3 kJ/mol。表列數值直接相加的差異，見下方核對說明。",
+        "latex": "\\Delta G^\\circ=-742.0-553.8-2(237.2)-(-1796.4)"
+      },
+      "b027": {
+        "enHash": "97ce6126f9bad63aac5ddf4679f0612cefe3e29045a0c685838526b952c8150d",
+        "zh": "式（5）。"
+      },
+      "b028": {
+        "enHash": "2325193d4b169faf60c138aae49944020fc922862916c915a470d308c65460bc",
+        "zh": "記得使用氣體常數 R = 0.008314 kJ/(K·mol)："
+      },
+      "b029": {
+        "enHash": "d23487e042294830c5164c1e9e5a75c9508330cca1873837c36da3c972db1219",
+        "zh": "ΔG° 為指數中的分子。"
+      },
+      "b030": {
+        "enHash": "5d805a7cfe680236c6af7b88629add54560879fceaa6b3fdfa54b0b9c0144c6a",
+        "zh": "原文後續使用 26.3 kJ/mol。"
+      },
+      "b031": {
+        "enHash": "46a214680c0c4dbe83559bf5fe51a76f1160ddb507dda73c708583fd0f6c7ac3",
+        "zh": "原文得到 K_eq = exp[−26.3/(0.008314 × 298.15)] ≈ exp(−10.61) ≈ 2.47 × 10⁻⁵ = 10⁻⁴·⁶¹。",
+        "latex": "K_{eq}=e^{-26.3/(0.008314\\times298.15)}\\approx2.47\\times10^{-5}"
+      },
+      "b032": {
+        "enHash": "ed8de0251caaff2525e0552b93a2da4d5e001e7044994e1cd8bac2ab4acacd91",
+        "zh": "因此，可以由標準生成 Gibbs 自由能表計算溶度積。"
+      },
+      "b033": {
+        "enHash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "zh": "第 1 頁。"
+      },
+      "b034": {
+        "enHash": "8d8feaf7780d6b65f43b3305ab71142e0bd5c8f36701fbe8db1f98f9599f14c9",
+        "zh": "式（6）。"
+      }
+    },
+    "explanation": [
+      {
+        "title": "先把反應物與生成物列完整",
+        "text": "標準反應自由能等於生成物的標準生成自由能總和，減去反應物的總和；各項都要乘以反應係數。石膏每莫耳釋放兩莫耳水，因此水的標準生成自由能要乘 2。"
+      },
+      {
+        "title": "為什麼平衡時反應商等於 K？",
+        "text": "一般狀態有 ΔG = ΔG° + RT ln Q。平衡時 ΔG = 0，所以 ln K = −ΔG°/(RT)。R 與 ΔG° 的能量單位必須一致，T 必須使用絕對溫度。"
+      },
+      {
+        "title": "原文數值核對",
+        "text": "依頁面已四捨五入的四個表值直接計算，−742.0 − 553.8 − 474.4 + 1796.4 = 26.2 kJ/mol；原文使用 26.3 kJ/mol。若採表值 26.2，298.15 K 下得到 K 約 2.57 × 10⁻⁵；若沿用 26.3，得到約 2.47 × 10⁻⁵。這裡保留原文計算，同時註明差異，不混用兩組結果。"
+      },
+      {
+        "title": "怎麼由 K 估算溶解度？",
+        "text": "若把純固體與水的活度取 1，Ksp = a(Ca²⁺) a(SO₄²⁻)。在忽略非理想性及其他物種的簡化情況，石膏溶解會產生等量鈣與硫酸根，m ≈ √Ksp ≈ 0.005 mol/kg。下一步應檢查離子強度，不能因此認定活度係數真的等於 1。"
+      }
+    ]
+  },
+  "S26:1": {
+    "complete": true,
+    "method": "Read the full rendered source page, correct each block, and reconstruct equations against the original layout.",
+    "blocks": {
+      "b001": {
+        "enHash": "794e37862a7a7366531b289da409fae0855b962a79b7c6e56f3f167fcb836cfd",
+        "zh": "溶解度與飽和狀態"
+      },
+      "b002": {
+        "enHash": "d510dd7d9dd1e4ee860062294bf47df37e7668e6b35efa72bddaae37175e65fd",
+        "zh": "ESS 312"
+      },
+      "b003": {
+        "enHash": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+        "zh": "日期分隔符。"
+      },
+      "b004": {
+        "enHash": "65aaa0cd15f753a9685afb59d1eeb57ae5a2a6d7ce2982427a1c57a6104a534b",
+        "zh": "2010 年 5 月 10 日。"
+      },
+      "b005": {
+        "enHash": "5016b6e523ce0df4f769867f7bc414575f42b6f71f46e13269afb5d71233aa17",
+        "zh": "我們常需要由水樣中量得的活度，判斷它相對某種礦物是未飽和還是過飽和。礦物接觸水後會溶解嗎？若水已過飽和，礦物可能沉澱，降低含水層孔隙度或堵塞管線。這些問題與地下水化學、污染物傳輸及地熱開發有關。"
+      },
+      "b006": {
+        "enHash": "51da31ab4c0cb0bf4f91991e586fa4a450a4ba76e3db496a1f0f407e2de4c5c0",
+        "zh": "考慮下列一般反應："
+      },
+      "b007": {
+        "enHash": "b9ff8342fd4c0c7b60a506bade425d2b5bee7de47e368945c45a5022603dd84b",
+        "zh": "aA + bB ⇌ cC + dD。",
+        "latex": "aA+bB\\rightleftharpoons cC+dD"
+      },
+      "b008": {
+        "enHash": "42553e43b54f5444ad87b9280bb42fc6a745cdc627284811730f7d8207daffc4",
+        "zh": "反應右側為 cC + dD。"
+      },
+      "b009": {
+        "enHash": "fd0ad9026eee596b7072a762941f60bef57e760a230edd450b3a634825685c2a",
+        "zh": "式（1）。"
+      },
+      "b010": {
+        "enHash": "e307b94c9c781f5bea02187e89400d482f77aece5ae8f3fbba4236c30c78d924",
+        "zh": "對反應物與生成物的任意活度，可寫成："
+      },
+      "b011": {
+        "enHash": "649d9d79303389edb64aaedbb8b177512edd101d1708df1c49c5a3199711a82c",
+        "zh": "ΔG = ΔG° + RT ln[(a_C^c a_D^d)/(a_A^a a_B^b)]。",
+        "latex": "\\Delta G=\\Delta G^\\circ+RT\\ln\\left(\\frac{a_C^c a_D^d}{a_A^a a_B^b}\\right)"
+      },
+      "b012": {
+        "enHash": "0e77e68ba5473d98840c3212f4a8cb801226494f1162c8001a9f4ed7b00cbaa8",
+        "zh": "式（2）。"
+      },
+      "b013": {
+        "enHash": "26d64828d598d0a017107687188bfe1c08c944c6437cd1f2a2745f82d903c3c8",
+        "zh": "反應商的分子為 a_C^c a_D^d。"
+      },
+      "b014": {
+        "enHash": "498fa8b51b79f59a0ca1b67567dcdd12439ba055b7e786a5a95a9f6fab8aa87a",
+        "zh": "此處將反應商 (a_C^c a_D^d)/(a_A^a a_B^b) 稱為離子活度積 IAP。"
+      },
+      "b015": {
+        "enHash": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "zh": "分母中 A 的活度項。"
+      },
+      "b016": {
+        "enHash": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+        "zh": "分母中 B 的活度項。"
+      },
+      "b017": {
+        "enHash": "213981771893b2b54ff8647e882e10c3db2dab30cda26842a8ca1dacb1b9c21a",
+        "zh": "以石膏溶解為例，生成 Ca²⁺、SO₄²⁻ 和 2H₂O，IAP = a(Ca²⁺)a(SO₄²⁻)。",
+        "latex": "IAP=a_{Ca^{2+}}a_{SO_4^{2-}}"
+      },
+      "b018": {
+        "enHash": "b70cfcd6811cb2e6b55e4d29068a49ce242e832805f32375be5f55b4d0a8cc83",
+        "zh": "石膏反應物為 CaSO₄·2H₂O。",
+        "latex": "CaSO_4\\cdot2H_2O\\rightleftharpoons Ca^{2+}+SO_4^{2-}+2H_2O"
+      },
+      "b019": {
+        "enHash": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "zh": "此處 4 是 SO₄²⁻ 的下標，文字擷取時被分開。"
+      },
+      "b020": {
+        "enHash": "22667084846754613e0e5588013cba3f1c267346af9a3c8300d6e5094cf926ee",
+        "zh": "相對地，平衡時 ΔG = 0，因此："
+      },
+      "b021": {
+        "enHash": "269e27d1b3dd67841c0be699f6130a23076a2de80906a056b1f7a0e7284632a5",
+        "zh": "ΔG° = −RT ln K_eq。",
+        "latex": "\\Delta G^\\circ=-RT\\ln K_{eq}"
+      },
+      "b022": {
+        "enHash": "46f789d1efeefad080846917a6a4a761d0e1804bb0a4f27fa4634a887ec26265",
+        "zh": "式（3）。"
+      },
+      "b023": {
+        "enHash": "844cd6c7628a946118f17b25abcf66f9381c9ed24ebc261eafdeb2a111fbf335",
+        "zh": "對溶解反應，這對應飽和溶液的情況：有過量固相存在，並在平衡下限制溶解離子的活度。"
+      },
+      "b024": {
+        "enHash": "f4c5003d1bf1731579ef4e9a8d6451cb497e27c70f4a637576506d0e67dc98e1",
+        "zh": "回到一般狀態的式（2），可重新寫為："
+      },
+      "b025": {
+        "enHash": "0a6c4bc30287ecc02a6e11e5e2efaef3fb695fb69a8623f8d2e2afa1bbac229f",
+        "zh": "ΔG = −RT ln K_eq + RT ln IAP = RT ln(IAP/K_eq)。",
+        "latex": "\\Delta G=RT\\ln\\frac{IAP}{K_{eq}}"
+      },
+      "b026": {
+        "enHash": "a7c89562f36621b7ec93baef9a567b6c0b96e0129798217557d70ed2902a5189",
+        "zh": "對數中的比值為 IAP/K_eq。",
+        "latex": "IAP/K_{eq}"
+      },
+      "b027": {
+        "enHash": "cbe3b52ccdb46fd15e9f52b372fc95b549e6d8a1c5202fda06e4f3bf478e41ca",
+        "zh": "式（4）。"
+      },
+      "b028": {
+        "enHash": "ee2c045d9a8c548eb9b9e6912ab25b286139e1406db7dbdea1aa387175a892ac",
+        "zh": "依溶液活度，可分成三種情況："
+      },
+      "b029": {
+        "enHash": "ae5f455b74d59d261097e2356437d8e30b07318856fd97d3825b24ff3cf1f2e0",
+        "zh": "若 IAP = K_eq，ΔG = 0，溶液處於平衡。"
+      },
+      "b030": {
+        "enHash": "a72e497c90809920c403fe2e5052c58ec7513813a43056b76aa461db4b217a78",
+        "zh": "若 IAP < K_eq，ΔG < 0，按所寫反應方向向右進行，礦物溶解。"
+      },
+      "b031": {
+        "enHash": "1c8ced4184d53f225392997ee08befb5f1640ffd621b6567c147e6a2c70006c6",
+        "zh": "若 IAP > K_eq，ΔG > 0，反應傾向向左進行；溶液過飽和，礦物具有沉澱的熱力學趨勢。"
+      },
+      "b032": {
+        "enHash": "c03b837a7ae5fcb41a282ac4c207ddafe51d4c81e8f1baf59de03b05df87c566",
+        "zh": "例如，地下水含 160 ppm Ca²⁺ 與 550 ppm SO₄²⁻。假設理想性，原文以 mol/kg 表示的近似活度為 4.0 × 10⁻³ 與 5.7 × 10⁻³，因此 IAP 約 2.3 × 10⁻⁵。教材以低精度近似 K_eq 判定其相對石膏為飽和；更精細的比較見下方說明。"
+      },
+      "b033": {
+        "enHash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "zh": "第 1 頁。"
+      }
+    },
+    "explanation": [
+      {
+        "title": "先決定你寫的是溶解還是沉澱反應",
+        "text": "教材把固體寫在左側，溶解離子寫在右側，因此 ΔG < 0 代表溶解方向有利。如果把反應倒寫，K 和 ΔG 的符號也要一起改，不能只記住「負值就是沉澱」這類脫離反應方向的口訣。"
+      },
+      {
+        "title": "從反應自由能走到飽和指數",
+        "text": "SI = log₁₀(IAP/Ksp)。因自然對數與常用對數相差 ln 10，所以對此溶解反應 ΔG = RT ln(10) × SI。SI > 0 時溶解方向不利，但反向沉澱是否迅速發生，還受成核與動力學控制。",
+        "latex": "\\Delta G=RT\\ln(10)\\,SI"
+      },
+      {
+        "title": "把 ppm 換成莫耳量",
+        "text": "對稀水溶液，以 1 kg 水近似 1 L 溶液時，160 mg 鈣除以約 40.08 g/mol，得約 3.99 mmol/kg；550 mg 硫酸根除以約 96.06 g/mol，得約 5.73 mmol/kg。兩者相乘約 2.29 × 10⁻⁵。此換算還未處理離子對及活度係數。"
+      },
+      {
+        "title": "「接近飽和」與完全相等",
+        "text": "若採前一份教材的 Ksp = 2.47 × 10⁻⁵，這組近似數據的 SI 約 −0.03，屬於接近飽和、略未飽和。原文把數據視為相等，是其使用精度下的簡化判讀。實際研究要使用一致常數、量測不確定度與完整物種模型。"
+      }
+    ]
+  },
+  "S115:1": {
+    "complete": true,
+    "method": "Read the full rendered source page, correct each block, and reconstruct equations against the original layout.",
+    "blocks": {
+      "b001": {
+        "enHash": "6ba127e11bb6412521ccc2ca0aec0b382f58563665a722b94b2f646cda799fc3",
+        "zh": "地球中心位於約 6370 km 深度；此圖用它作為地球半徑的教學近似。"
+      },
+      "b002": {
+        "enHash": "9ca57dc1bed2319e410aa544a54d69f9e232385a9f22edfa91bc443d9f02e1a8",
+        "zh": "地球總質量約為 6 × 10²⁷ g。原圖的指數為 27；文字辨識誤讀成 77，此處已依原圖校正。"
+      },
+      "b003": {
+        "enHash": "336b92dbc4ddb39a72b6e873e217fffe3d6c671e4a2603012b12e27922032dcf",
+        "zh": "地殼（Crust）：CC 指大陸地殼，OC 在地表標示時指海洋地殼。"
+      },
+      "b004": {
+        "enHash": "f3e360d89952f40d3b79d0b07dd0b94f1cbf9017cba5d2a5f8128e4146d6e3c1",
+        "zh": "大陸地殼約占整體地球質量的 0.4%。"
+      },
+      "b005": {
+        "enHash": "7542e1b53f928e48a3a9a2c5089e7ad3a2c9f1c3b485716766b593204688b58d",
+        "zh": "大陸地殼的質量約為 2 × 10²⁵ g。"
+      },
+      "b006": {
+        "enHash": "0c5f46436f60e095956755b00a57589e970b06a42285071078fb8fd271aff3e1",
+        "zh": "表格由上而下：海洋地殼（OC）0.1%、6 × 10²⁴ g；上部地函（UM）10.3%、6 × 10²⁶ g、主要礦物相 5；過渡帶（TZ）7.5%、4.5 × 10²⁶ g、主要相 2；下部地函（LM）49.2%、2.9 × 10²⁷ g、主要相 2；外核（OC）30.8%、1.8 × 10²⁷ g、主要相 1；內核（IC）1.7%、1 × 10²⁶ g、主要相 1。地殼的礦物種類在原圖簡化表中列為超過 3000。各數值依原圖保留，為概略教學值。"
+      }
+    },
+    "explanation": [
+      {
+        "title": "先辨認圖的兩種資訊",
+        "text": "左側用扇形剖面表示深度分層，右側用表格列質量比例、質量與礦物相數。深度是幾何位置，質量比例還取決於各層體積與密度；不能只依圖上厚薄估計質量。"
+      },
+      {
+        "title": "全部縮寫對照",
+        "text": "CC = Continental Crust，大陸地殼，圖示厚度約 0–50 km；地表的 OC = Oceanic Crust，海洋地殼，約 0–10 km。UM = Upper Mantle，上部地函；TZ = Transition Zone，過渡帶；LM = Lower Mantle，下部地函；深處的 OC = Outer Core，外核；IC = Inner Core，內核。同一縮寫 OC 在這張圖被用於兩個不同部位，要依位置區分。"
+      },
+      {
+        "title": "讀取深度標示",
+        "text": "原圖使用的界線依序為地表 0、400 km、670 km、2890 km、5150 km，最後在 6370 km 到達中心。這是教材的簡化分層與近似深度；地殼厚度也不在所有位置相同。"
+      },
+      {
+        "title": "表頭與漏擷取的海洋列",
+        "text": "% of BE 表示占整體地球（Bulk Earth）的質量百分比；Mass in gms 表示質量，單位為公克；# of minerals (phases) 表示教材列出的礦物或相的數目。Ocean 是海洋，原圖只列其質量約 1 × 10²⁴ g，未列完整百分比與礦物相數。這一列在 OCR 中遺漏，已在此補回。"
+      },
+      {
+        "title": "用單位換算自我檢查",
+        "text": "1 kg = 1000 g，所以 6 × 10²⁷ g = 6 × 10²⁴ kg。若 OCR 把 27 讀成 77，會差 10⁵⁰ 倍；閱讀科學圖時，指數與單位必須回原圖核對。"
+      },
+      {
+        "title": "這張圖可以怎麼用？",
+        "text": "它建立各化學庫的尺度感：地殼相對質量小，地函占整體地球的大部分，地核也有很大質量比例。原表的主要相數與百分比是概略模式，並非所有深度、溫壓及組成下的完整礦物清單。"
+      }
+    ]
+  }
+}

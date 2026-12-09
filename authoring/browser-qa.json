@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "environment": "Local in-app browser",
+  "subjects": {
+    "checked": 18,
+    "failed": 0
+  },
+  "labs": {
+    "checked": 15,
+    "failed": 0,
+    "mathErrors": 0
+  },
+  "sourceBoundaryPages": {
+    "sources": 198,
+    "pages": 372,
+    "passed": 372,
+    "failed": 0
+  },
+  "mobile": {
+    "width": 390,
+    "bodyWidth": 390,
+    "bilingualColumns": 1
+  },
+  "storage": [
+    "Notes persisted after reload",
+    "Bookmarks persisted after reload",
+    "Image annotations persisted after reload"
+  ],
+  "sourcePdfViewer": "S11 page 1 rendered successfully",
+  "search": "Title/concept and full-page search passed",
+  "consoleErrors": 0,
+  "semanticReview": "These browser checks do not constitute scientific or translation review."
+}

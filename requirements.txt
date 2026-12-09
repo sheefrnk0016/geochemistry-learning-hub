@@ -1,0 +1,8 @@
+pymupdf==1.26.7
+pillow>=11,<13
+ctranslate2>=4.6,<5
+sentencepiece>=0.2,<0.3
+opencc-python-reimplemented==0.1.7
+numpy>=2,<3
+pyyaml>=6,<7
+setuptools>=75
